@@ -25,3 +25,9 @@ Append-only decisions and context for this repo.
 - Final gates: typecheck clean, lint clean, doctor 20/20, `openspec validate` passed.
 - Verified at 390x844: catalog, gold/garnet re-render, price update to $825, cart add and total, dark variant. Captures in `docs/mocks/2026-11-29-jewelry-concept-store/`.
 - Native device smoke not run: no simulator or device is attached to this machine. Web emulation is the visual proof on disk.
+
+## 2026-11-29 — Remote published
+
+- Owner authorized publishing in this turn. Created `stussysenik/jewelry-customizer` as private via `gh repo create --private --source=. --remote=origin --push`; private chosen as the reversible default, public is one command away.
+- Pushed all three commits to `main`; `git ls-remote origin refs/heads/main` and local `HEAD` both read `70c9e407d73e4b108c7610180a12df47fa578c1b`.
+- Working tree clean after the push; origin points at `https://github.com/stussysenik/jewelry-customizer.git`.
